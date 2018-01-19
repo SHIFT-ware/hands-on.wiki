@@ -1,7 +1,7 @@
 # SHIFT ware ハンズオン トップページ
 
-1. 初期構築編
-2. 設定変更編
-3. ロール開発編
+* [初期構築編](Initial Construction)
+* [設定変更編](Configure)
+* [ロール開発編](Develop Role)
 
 
