@@ -68,7 +68,11 @@ PLAY RECAP *********************************************************************
 ```
 
 ### Excel2YAMLの作成
-ターゲットへの設定内容を記述します。
+ターゲットの設定内容を記載し、SHIFT wareが読み込める設定ファイルにしましょう。
+
+* [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_01.xlsm`をダウンロードします。
+
+
 
 ### SHIFT wareの実行
 
