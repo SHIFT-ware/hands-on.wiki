@@ -70,9 +70,29 @@ PLAY RECAP *********************************************************************
 ### Excel2YAMLの作成
 ターゲットの設定内容を記載し、SHIFT wareが読み込める設定ファイルにしましょう。
 
-* [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_01.xlsm`をダウンロードします。
+* 適当なディレクトリを作成します。
 
+* [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_01.xlsm`をダウンロードし、先に作成したディレクトリに配置します。
 
+* Microsoft Excelにて`Excel2YAML_sample_01.xlsm`を開きます。
+
+* `Inventory`シートを表示し、`<targetIP>`にターゲットのIP、`<targetPass>`にターゲットのrootパスワードを入力します。その後左上の`インベントリファイルを作成`ボタンをクリックします。
+
+* `インベントリファイルを出力しました`と表示されたら、`OK`をクリックします。
+
+* `<targetIP>`シートを表示し、`<targetIP>`にターゲットのIPを入力します。その後左上の`サーバ設定ファイルを作成`ボタンをクリックします。
+
+* `サーバ設定ファイルを出力しました`と表示されたら、`OK`をクリックします。
+
+* `Excel2YAML_sample_01.xlsm`を配置したディレクトリに以下のサブディレクトリが作成されたことを確認します。
+  * inventory
+  * property
+
+* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルおよびディレクトリをコントローラの`Shift_Env`の中にコピーします。
+  * inventory/Ansible.1.inventory
+  * inventory/Serverspec.1.inventory
+  * property/host_vars
+  * property/properties.yml
 
 ### SHIFT wareの実行
 
