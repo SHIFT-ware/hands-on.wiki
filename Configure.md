@@ -31,7 +31,7 @@ SHIFT wareを実行し、httpdの設定を変更しましょう。
 
 **ここでは再びコントローラで作業します。**
 
-* 以下のコマンドを実行し、Serverspecを実行します。まだ設定は行っていないため、`NG=X`と表示されれば成功です。
+* 以下のコマンドを実行し、Serverspecを実行します。まだ設定は行っていないため、`NG=16`と表示されれば成功です。
 
 ```
 # Shift_Bin/Spec-play.sh run
@@ -43,7 +43,7 @@ SHIFT wareを実行し、httpdの設定を変更しましょう。
 # Shift_Bin/Ansible-play.sh run
 ```
 
-* 以下のコマンドを実行し、Serverspecを実行します。今度は設定後となるため、`OK=X`と表示されれば成功です。
+* 以下のコマンドを実行し、Serverspecを実行します。今度は設定後となるため、`OK=22`と表示されれば成功です。
 
 ```
 # Shift_Bin/Spec-play.sh run
