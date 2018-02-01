@@ -96,10 +96,31 @@ PLAY RECAP *********************************************************************
   * property/host_vars
   * property/properties.yml
 
-### SHIFT wareの実行
-SHIFT wareを実行し、httpdをターゲットにインストールしましょう。
+### httpdパッケージの配置
+httpdパッケージを`Shift_Env`に配置して、Shift wareが利用できるようにしましょう。
 
 **ここでは再びコントローラで作業します。**
+
+* 以下のコマンドでhttpdパッケージを含んだtarボールをダウンロードします。
+
+```
+# curl -O http://Shift-ware-Host/httpd-packages.tar.gz
+```
+
+* ダウンロードしたtarボールを解凍します。
+
+```
+# tar xvfz httpd-packages.tar.gz
+```
+
+* 以下のコマンドで解凍されたパッケージを全て`Shift_Env/files`の下に移動します。
+
+```
+# mv httpd-packages/* Shift_Env/files
+```
+
+### SHIFT wareの実行
+SHIFT wareを実行し、httpdをターゲットにインストールしましょう。
 
 * 以下のコマンドを実行し、Serverspecを実行します。まだ設定は行っていないため、`NG=5`と表示されれば成功です。
 
