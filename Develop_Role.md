@@ -5,8 +5,8 @@ SHIFT wareにロールを追加してみましょう。
 * 監視ツールmonitの設定・テストを行うロールを作成する
 * 作成したロールを用いて、ターゲットのhttpdプロセスの監視を開始する
 
-![academy-03.png](images/academy-03.png)
-![academy-04.png](images/academy-04.png)
+<img src="images/academy-03.png" width="50%">
+<img src="images/academy-04.png" width="50%">
 
 ## ハンズオン手順
 [トップページへ](Home)
