@@ -97,5 +97,34 @@ PLAY RECAP *********************************************************************
   * property/properties.yml
 
 ### SHIFT wareの実行
+SHIFT wareを実行し、httpdをターゲットにインストールしましょう。
+
+**ここでは再びコントローラで作業します。**
+
+* 以下のコマンドを実行し、Serverspecを実行します。まだ設定は行っていないため、`NG=5`と表示されれば成功です。
+
+```
+# Shift_Bin/Spec-play.sh run
+```
+
+* 以下のコマンドを実行し、Ansibleを実行します。PreDevツールと同様、`unreachable=0`、`failed=0`となれば設定は成功です。
+
+```
+# Shift_Bin/Ansible-play.sh run
+```
+
+* 以下のコマンドを実行し、Serverspecを実行します。今度は設定後となるため、`OK=5`と表示されれば成功です。
+
+```
+# Shift_Bin/Spec-play.sh run
+```
+
+* 最後にデフォルトページに以下のコマンドでアクセスできることを確認します。`It works!`と表示されれば成功です。
+
+```
+# curl <targetIP>
+```
+
+お疲れ様でした。一息ついてから[[Configure|設定変更編]]に進みましょう！
 
 [トップページへ](Home)
