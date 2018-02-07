@@ -5,7 +5,7 @@ SHIFT wareにロールを追加してみましょう。
 * 監視ツールmonitの設定・テストを行うロールを作成する
 * 作成したロールを用いて、ターゲットのhttpdプロセスの監視を開始する
 
-<img src="images/academy-03.png" width="49%"> <img src="images/academy-04.png" width="49%">
+![academy-03.png](images/academy-03.png)
 
 ## ハンズオン手順
 ### Serverspecロールを開発する
@@ -170,14 +170,85 @@ if 5 restarts within 5 cycles then unmonitor
 
 * `:wq`を入力し、ファイルを保存して閉じます。
 
-### Excel2YAMLの作成
-新規ロールに対する設定を付加した、設定ファイルを生成しましょう。
+### Excel2YAMLの編集
+新規ロールに対する設定項目をExcel2YAMLに追加しましょう。
 
 **ここでは、コントローラではなくクライアントPCにて作業します。**
 
-* [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_03.xlsm`をダウンロードし、`Excel2YAML_sample_01.xlsm`を配置したのと同じディレクトリに配置します。
+* Microsoft Excelにて`Excel2YAML_sample_02.xlsm`を開きます。開いたら`編集を有効にする`ボタンをクリック、その後`コンテンツの有効化`ボタンをクリックして、編集可能な状態にします。
 
-* Microsoft Excelにて`Excel2YAML_sample_03.xlsm`を開きます。開いたら`編集を有効にする`ボタンをクリック、その後`コンテンツの有効化`ボタンをクリックして、編集可能な状態にします。
+* `Inventory`シートを表示し、T列およびU列をコピーします。その後、V列を右クリックし`コピーしたセルの挿入`を選択します。
+
+* 挿入した列の18行目に`1-0199_monit`と入力します。
+
+* `<targetIP>シート`を表示します。
+
+* M列上の`+`ボタンをクリックして、管理者用パラメータを表示させます。
+
+* 589行目から594行目をコピーします。その後、607行目を右クリックし`コピーしたセルの挿入`を選択します。
+
+* コピーした行のC列からO列、およびV列の内容を削除します。
+
+* コピーした行のN列に以下の内容をコピー&ペーストします。(一度メモ帳にコピーしてから、メモ帳の内容をペーストするとうまく張ることができます)
+
+```
+monit
+  state
+  enabled
+  targets
+    - name
+      pid_file
+```
+
+* コピーした行のO列に以下の内容をコピー&ペーストします。
+
+```
+Object
+String
+Boolean
+Object
+String
+String
+```
+
+* コピーした行のV列に以下の内容をコピー&ペーストします。
+
+```
+1-0199_monit
+1-0199_monit
+1-0199_monit
+1-0199_monit
+1-0199_monit
+1-0199_monit
+```
+
+* M列上の`-`ボタンをクリックして、管理者用パラメータを閉じます。
+
+* 607行C列目を選択して、以下の内容をコピー&ペーストします。
+
+```
+monit		
+起動状態		
+自動起動設定		
+監視対象		
+	名前	
+	PIDファイルパス	
+```
+
+* 608行J列目を選択して、以下の内容をコピー&ペーストします。
+
+```
+started	started
+yes	yes
+	
+httpd	httpd
+/var/run/httpd.pid	/var/run/httpd.pid
+```
+
+### Excel2YAMLの実行
+新規ロールに対する設定を付加した、設定ファイルを生成しましょう。
+
+**引き続き、クライアントPCにて作業します。**
 
 * `Inventory`シートを表示し、`<targetIP>`にターゲットのIP、`<targetPass>`にターゲットのrootパスワードを入力します。その後左上の`インベントリファイルを作成`ボタンをクリックします。
 
