@@ -76,7 +76,7 @@ PLAY RECAP *********************************************************************
 
 * [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_01.xlsm`をダウンロードし、先に作成したディレクトリに配置します。
 
-* Microsoft Excelにて`Excel2YAML_sample_01.xlsm`を開きます。
+* Microsoft Excelにて`Excel2YAML_sample_01.xlsm`を開きます。開いたら`編集を有効にする`ボタンをクリック、その後`コンテンツの有効化`ボタンをクリックして、編集可能な状態にします。
 
 * `Inventory`シートを表示し、`<targetIP>`にターゲットのIP、`<targetPass>`にターゲットのrootパスワードを入力します。その後左上の`インベントリファイルを作成`ボタンをクリックします。
 
@@ -90,11 +90,14 @@ PLAY RECAP *********************************************************************
   * inventory
   * property
 
-* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルおよびディレクトリをコントローラの`Shift_Env`の中にコピーします。
-  * inventory/Ansible.1.inventory
-  * inventory/Serverspec.1.inventory
-  * property/host_vars
-  * property/properties.yml
+* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルをコントローラにコピーします。
+
+|コピー元|コピー先|
+|---|---|
+|inventory/Ansible.1.inventory|Shift_Env/Ansible.1.inventory|
+|inventory/Serverspec.1.inventory|Shift_Env/Serverspec.1.inventory|
+|property/host_vars/\<targetIP\>.yml|Shift_Env/host_vars/\<targetIP\>.yml|
+|property/properties.yml|Shift_Env/properties.yml|
 
 ### httpdパッケージの配置
 httpdパッケージを`Shift_Env`に配置して、Shift wareが利用できるようにしましょう。
