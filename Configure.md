@@ -16,7 +16,7 @@ SHIFT wareでサーバの設定変更をしてみましょう。
 
 * [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_02.xlsm`をダウンロードし、`Excel2YAML_sample_01.xlsm`を配置したのと同じディレクトリに配置します。
 
-* Microsoft Excelにて`Excel2YAML_sample_02.xlsm`を開きます。
+* Microsoft Excelにて`Excel2YAML_sample_02.xlsm`を開きます。開いたら`編集を有効にする`ボタンをクリック、その後`コンテンツの有効化`ボタンをクリックして、編集可能な状態にします。
 
 * `<targetIP>`シートを表示し、`<targetIP>`にターゲットのIPを入力します。その後左上の`サーバ設定ファイルを作成`ボタンをクリックします。
 
