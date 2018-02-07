@@ -22,9 +22,12 @@ SHIFT wareでサーバの設定変更をしてみましょう。
 
 * `サーバ設定ファイルを出力しました`と表示されたら、`OK`をクリックします。
 
-* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルおよびディレクトリをコントローラの`Shift_Env`の中にコピーします。
-  * property/host_vars
-  * property/properties.yml
+* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルをコントローラにコピーします。
+
+|コピー元|コピー先|
+|---|---|
+|property/host_vars/\<targetIP\>.yml|Shift_Env/host_vars/\<targetIP\>.yml|
+|property/properties.yml|Shift_Env/properties.yml|
 
 ### SHIFT wareの実行
 SHIFT wareを実行し、httpdの設定を変更しましょう。
