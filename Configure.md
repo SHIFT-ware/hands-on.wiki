@@ -1,5 +1,5 @@
 # SHIFT ware ハンズオン - 設定変更編 -
-サーバの設定変更をSHIFT wareでしてみましょう。
+SHIFT wareでサーバの設定変更をしてみましょう。
 
 ## ハンズオンの目標
 * ターゲットのhttpdサービスがハンズオン共有のAPサーバ(Tomcat)と連携するように設定する
@@ -16,22 +16,25 @@
 
 * [ここ](https://github.com/SHIFT-ware/hands-on/releases)からExcel2YAMLのサンプルファイル`Excel2YAML_sample_02.xlsm`をダウンロードし、`Excel2YAML_sample_01.xlsm`を配置したのと同じディレクトリに配置します。
 
-* Microsoft Excelにて`Excel2YAML_sample_02.xlsm`を開きます。
+* Microsoft Excelにて`Excel2YAML_sample_02.xlsm`を開きます。開いたら`編集を有効にする`ボタンをクリック、その後`コンテンツの有効化`ボタンをクリックして、編集可能な状態にします。
 
 * `<targetIP>`シートを表示し、`<targetIP>`にターゲットのIPを入力します。その後左上の`サーバ設定ファイルを作成`ボタンをクリックします。
 
 * `サーバ設定ファイルを出力しました`と表示されたら、`OK`をクリックします。
 
-* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルおよびディレクトリをコントローラの`Shift_Env`の中にコピーします。
-  * property/host_vars
-  * property/properties.yml
+* SCPクライアントを利用し、コントローラに接続します。その後以下のファイルをコントローラにコピーします。
+
+|コピー元|コピー先|
+|---|---|
+|property/host_vars/\<targetIP\>.yml|Shift_Env/host_vars/\<targetIP\>.yml|
+|property/properties.yml|Shift_Env/properties.yml|
 
 ### SHIFT wareの実行
 SHIFT wareを実行し、httpdの設定を変更しましょう。
 
 **ここでは再びコントローラで作業します。**
 
-* 以下のコマンドを実行し、Serverspecを実行します。まだ設定は行っていないため、`NG=X`と表示されれば成功です。
+* 以下のコマンドを実行し、Serverspecを実行します。まだ設定は行っていないため、`NG=16`と表示されれば成功です。
 
 ```
 # Shift_Bin/Spec-play.sh run
@@ -43,7 +46,7 @@ SHIFT wareを実行し、httpdの設定を変更しましょう。
 # Shift_Bin/Ansible-play.sh run
 ```
 
-* 以下のコマンドを実行し、Serverspecを実行します。今度は設定後となるため、`OK=X`と表示されれば成功です。
+* 以下のコマンドを実行し、Serverspecを実行します。今度は設定後となるため、`OK=22`と表示されれば成功です。
 
 ```
 # Shift_Bin/Spec-play.sh run
