@@ -179,13 +179,19 @@ if 5 restarts within 5 cycles then unmonitor
 
 * `Inventory`シートを表示し、T列およびU列をコピーします。その後、V列を右クリックし`コピーしたセルの挿入`を選択します。
 
+![academy-04.png](images/academy-04.png)
+
 * 挿入した列の18行目に`1-0199_monit`と入力します。
 
 * `<targetIP>シート`を表示します。
 
 * M列上の`+`ボタンをクリックして、管理者用パラメータを表示させます。
 
+![academy-05.png](images/academy-05.png)
+
 * 589行目から594行目をコピーします。その後、607行目を右クリックし`コピーしたセルの挿入`を選択します。
+
+![academy-06.png](images/academy-06.png)
 
 * コピーした行のC列からO列、およびV列の内容を削除します。
 
@@ -199,6 +205,8 @@ monit
     - name
       pid_file
 ```
+
+![academy-07.png](images/academy-07.png)
 
 * コピーした行のO列に以下の内容をコピー&ペーストします。
 
@@ -223,6 +231,8 @@ String
 ```
 
 * M列上の`-`ボタンをクリックして、管理者用パラメータを閉じます。
+
+![academy-08.png](images/academy-08.png)
 
 * 607行C列目を選択して、以下の内容をコピー&ペーストします。
 
